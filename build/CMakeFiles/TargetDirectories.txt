@@ -1,0 +1,3 @@
+/home/kiran/Desktop/try.21_aug_zip/try/build/CMakeFiles/simMain.dir
+/home/kiran/Desktop/try.21_aug_zip/try/build/CMakeFiles/edit_cache.dir
+/home/kiran/Desktop/try.21_aug_zip/try/build/CMakeFiles/rebuild_cache.dir

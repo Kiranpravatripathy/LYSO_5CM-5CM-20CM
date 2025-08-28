@@ -1,5 +1,4 @@
 /*#include "PhysicsList.hh"
-
 #include <G4EmLivermorePolarizedPhysics.hh>
 #include <G4OpticalPhysics.hh>
 #include <G4SystemOfUnits.hh>
@@ -17,6 +16,33 @@ void PhysicsList::SetCuts() {
 }*/
 
 
+#include "PhysicsList.hh"
+
+#include <G4EmLivermorePhysics.hh>
+#include <G4SystemOfUnits.hh>
+
+// Constructor: register only the Livermore EM physics
+PhysicsList::PhysicsList()
+ : G4VModularPhysicsList()
+{
+  RegisterPhysics(new G4EmLivermorePhysics());
+}
+
+PhysicsList::~PhysicsList() {}
+
+// Forward construct particles to the base class
+void PhysicsList::ConstructParticle() {
+  G4VModularPhysicsList::ConstructParticle();
+}
+
+// Forward process construction to the base class
+void PhysicsList::ConstructProcess() {
+  G4VModularPhysicsList::ConstructProcess();
+}
+
+void PhysicsList::SetCuts() {
+  SetCutsWithDefault();
+}
 
 
 

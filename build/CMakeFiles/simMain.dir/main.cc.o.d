@@ -522,7 +522,21 @@ CMakeFiles/simMain.dir/main.cc.o: \
  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/icomsdefs.hh \
  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4VStateDependent.hh \
  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4UIcommandStatus.hh \
- /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/QGSP_BERT.hh \
+ /home/kiran/Desktop/try.21_aug_zip/try/include/DetectorConstruction.hh \
+ /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4VUserDetectorConstruction.hh \
+ /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4LogicalVolume.hh \
+ /home/kiran/Desktop/try.21_aug_zip/try/include/PrimaryGeneratorAction.hh \
+ /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4VUserPrimaryGeneratorAction.hh \
+ /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4ParticleGun.hh \
+ /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4VPrimaryGenerator.hh \
+ /home/kiran/Desktop/try.21_aug_zip/try/include/EventAction.hh \
+ /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4UserEventAction.hh \
+ /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4String.hh \
+ /home/kiran/Desktop/try.21_aug_zip/try/include/SteppingAction.hh \
+ /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4UserSteppingAction.hh \
+ /home/kiran/Desktop/try.21_aug_zip/try/include/RunAction.hh \
+ /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4UserRunAction.hh \
+ /home/kiran/Desktop/try.21_aug_zip/try/include/PhysicsList.hh \
  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4VModularPhysicsList.hh \
  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4VPhysicsConstructor.hh \
  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4PhysicsListHelper.hh \
@@ -585,18 +599,4 @@ CMakeFiles/simMain.dir/main.cc.o: \
  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4ProductionCutsTable.hh \
  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4MaterialCutsCouple.hh \
  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4ProductionCuts.hh \
- /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4MCCIndexConversionTable.hh \
- /home/kiran/Desktop/try.21_aug_zip/try/include/DetectorConstruction.hh \
- /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4VUserDetectorConstruction.hh \
- /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4LogicalVolume.hh \
- /home/kiran/Desktop/try.21_aug_zip/try/include/PrimaryGeneratorAction.hh \
- /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4VUserPrimaryGeneratorAction.hh \
- /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4ParticleGun.hh \
- /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4VPrimaryGenerator.hh \
- /home/kiran/Desktop/try.21_aug_zip/try/include/EventAction.hh \
- /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4UserEventAction.hh \
- /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4String.hh \
- /home/kiran/Desktop/try.21_aug_zip/try/include/SteppingAction.hh \
- /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4UserSteppingAction.hh \
- /home/kiran/Desktop/try.21_aug_zip/try/include/RunAction.hh \
- /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4UserRunAction.hh
+ /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4MCCIndexConversionTable.hh

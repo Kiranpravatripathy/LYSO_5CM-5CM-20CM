@@ -67,6 +67,8 @@ void SteppingAction::UserSteppingAction(const G4Step* step)
     step->GetPostStepPoint()
         ->GetProcessDefinedStep()
         ->GetProcessName();
+        
+  //std::cout<<"Process name is "<<procName<<std::endl;     
 
   fEventAction->RecordStep(z_mm, r_mm, edep, procName);
 }

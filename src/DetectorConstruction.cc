@@ -1,4 +1,4 @@
-/*#include "DetectorConstruction.hh"
+#include "DetectorConstruction.hh"
 
 #include "G4Box.hh"
 #include "G4LogicalVolume.hh"
@@ -61,10 +61,10 @@ G4VPhysicalVolume* DetectorConstruction::Construct() {
 G4LogicalVolume* DetectorConstruction::GetCrystalVolume() {
   return crystalVolume;
 }
-*/
 
 
-#include "DetectorConstruction.hh"
+
+/*#include "DetectorConstruction.hh"
 
 #include "G4Box.hh"
 #include "G4LogicalVolume.hh"
@@ -127,7 +127,7 @@ G4VPhysicalVolume* DetectorConstruction::Construct() {
 G4LogicalVolume* DetectorConstruction::GetCrystalVolume() {
   return crystalVolume;
 }
-
+*/
 
 
 

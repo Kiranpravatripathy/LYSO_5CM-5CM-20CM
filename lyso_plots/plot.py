@@ -2,8 +2,8 @@ import pandas as pd
 import matplotlib.pyplot as plt
 
 # Load data
-radial = pd.read_csv("radial_byProcess_10kev.txt", delim_whitespace=True, comment='#')
-depth = pd.read_csv("depth_byProcess_10kev.txt", delim_whitespace=True, comment='#')
+radial = pd.read_csv("radial_byProcess_511kev.txt", delim_whitespace=True, comment='#')
+depth = pd.read_csv("depth_byProcess_511kev.txt", delim_whitespace=True, comment='#')
 
 def get_99_percent_length(df, axis_col):
     total_energy = df["Cumul"].iloc[-1]

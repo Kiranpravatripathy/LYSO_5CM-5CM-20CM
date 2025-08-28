@@ -4,6 +4,7 @@
 CMakeFiles/simMain.dir/main.cc.o: /home/kiran/Desktop/try.21_aug_zip/try/main.cc \
   /home/kiran/Desktop/try.21_aug_zip/try/include/DetectorConstruction.hh \
   /home/kiran/Desktop/try.21_aug_zip/try/include/EventAction.hh \
+  /home/kiran/Desktop/try.21_aug_zip/try/include/PhysicsList.hh \
   /home/kiran/Desktop/try.21_aug_zip/try/include/PrimaryGeneratorAction.hh \
   /home/kiran/Desktop/try.21_aug_zip/try/include/RunAction.hh \
   /home/kiran/Desktop/try.21_aug_zip/try/include/SteppingAction.hh \
@@ -285,7 +286,6 @@ CMakeFiles/simMain.dir/main.cc.o: /home/kiran/Desktop/try.21_aug_zip/try/main.cc
   /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/PTL/Globals.hh \
   /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/PTL/Types.hh \
   /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/PTL/Utility.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/QGSP_BERT.hh \
   /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/Randomize.hh \
   /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/evtdefs.hh \
   /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/geomdefs.hh \
@@ -1482,240 +1482,60 @@ CMakeFiles/simMain.dir/src/EventAction.cc.o: /home/kiran/Desktop/try.21_aug_zip/
 
 CMakeFiles/simMain.dir/src/PhysicsList.cc.o: /home/kiran/Desktop/try.21_aug_zip/try/src/PhysicsList.cc \
   /home/kiran/Desktop/try.21_aug_zip/try/include/PhysicsList.hh \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/DRand48Engine.h \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/DualRand.h \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/Hurd160Engine.h \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/Hurd288Engine.h \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/JamesRandom.h \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/MTwistEngine.h \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/MixMaxRng.h \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/RandBinomial.h \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/RandBinomial.icc \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/RandBit.h \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/RandBit.icc \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/RandBreitWigner.h \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/RandBreitWigner.icc \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/RandChiSquare.h \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/RandChiSquare.icc \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/RandEngine.h \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/RandExpZiggurat.h \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/RandExponential.h \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/RandExponential.icc \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/RandFlat.h \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/RandFlat.icc \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/RandGamma.h \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/RandGamma.icc \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/RandGauss.h \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/RandGauss.icc \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/RandGaussQ.h \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/RandGaussQ.icc \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/RandGaussT.h \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/RandGaussT.icc \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/RandGaussZiggurat.h \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/RandGeneral.h \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/RandGeneral.icc \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/RandLandau.h \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/RandLandau.icc \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/RandPoisson.h \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/RandPoisson.icc \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/RandPoissonQ.h \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/RandPoissonQ.icc \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/RandPoissonT.h \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/RandPoissonT.icc \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/RandSkewNormal.h \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/RandSkewNormal.icc \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/RandStudentT.h \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/RandStudentT.icc \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/Random.h \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/Random.icc \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/RandomEngine.h \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/RandomEngine.icc \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/Randomize.h \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/RanecuEngine.h \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/Ranlux64Engine.h \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/RanluxEngine.h \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/RanluxppEngine.h \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/RanshiEngine.h \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/Stat.h \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/TripleRand.h \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/defs.h \
   /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Units/PhysicalConstants.h \
   /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Units/SystemOfUnits.h \
   /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Units/defs.h \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Utility/defs.h \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Utility/memory.h \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Utility/noncopyable.h \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Utility/thread_local.h \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Vector/AxisAngle.h \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Vector/AxisAngle.icc \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Vector/LorentzVector.h \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Vector/LorentzVector.icc \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Vector/Rotation.h \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Vector/Rotation.icc \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Vector/RotationInterfaces.h \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Vector/RotationInterfaces.icc \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Vector/RotationX.h \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Vector/RotationX.icc \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Vector/RotationY.h \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Vector/RotationY.icc \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Vector/RotationZ.h \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Vector/RotationZ.icc \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Vector/ThreeVector.h \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Vector/ThreeVector.icc \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Vector/ZMxpv.h \
-  /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Vector/defs.h \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4Allocator.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4AllocatorPool.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4AtomicShell.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4AtomicShellEnumerator.hh \
   /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4AutoLock.hh \
   /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4Backtrace.hh \
   /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4Cache.hh \
   /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4CacheDetails.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4DNAModelSubType.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4DataVector.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4DataVector.icc \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4DensityEffectCalculator.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4DynamicParticle.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4DynamicParticle.icc \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4Electron.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4ElectronOccupancy.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4Element.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4ElementTable.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4ElementVector.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4EmElementSelector.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4EmFluoDirectory.hh \
   /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4EmLivermorePhysics.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4EmModelManager.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4EmParameters.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4EmProcessSubType.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4EmSaturation.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4EmSecondaryParticleType.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4EmTableType.hh \
   /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4EnvironmentUtils.hh \
   /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4Exception.hh \
   /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4ExceptionSeverity.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4ForceCondition.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4GPILSelection.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4Gamma.hh \
   /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4GeomSplitter.hh \
   /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4GlobalConfig.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4IonisParamElm.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4IonisParamMat.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4Isotope.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4IsotopeVector.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4Log.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4LogicalVolume.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4LogicalVolume.icc \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4LorentzVector.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4LossTableManager.hh \
   /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4MCCIndexConversionTable.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4Material.hh \
   /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4MaterialCutsCouple.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4MaterialPropertiesIndex.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4MaterialPropertiesTable.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4MaterialPropertyVector.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4MaterialTable.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4MscStepLimitType.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4NuclearFormfactorType.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4OrderedTable.hh \
   /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4PDefManager.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4ParticleChange.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4ParticleChange.icc \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4ParticleChangeForLoss.hh \
   /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4ParticleDefinition.hh \
   /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4ParticleDefinition.icc \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4ParticleMomentum.hh \
   /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4ParticleTable.hh \
   /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4ParticleTable.icc \
   /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4ParticleTableIterator.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4PhysicsFreeVector.hh \
   /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4PhysicsListHelper.hh \
   /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4PhysicsListOrderingParameter.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4PhysicsLogVector.hh \
   /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4PhysicsModelCatalog.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4PhysicsTable.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4PhysicsTable.icc \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4PhysicsVector.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4PhysicsVector.icc \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4PhysicsVectorType.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4Positron.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4ProcessManager.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4ProcessManager.icc \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4ProcessType.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4ProcessVector.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4ProcessVector.icc \
   /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4ProductionCuts.hh \
   /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4ProductionCutsTable.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4Profiler.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4Profiler.icc \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4ReferenceCountedHandle.hh \
   /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4Region.hh \
   /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4Region.icc \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4RotationMatrix.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4SandiaTable.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4Step.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4Step.icc \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4StepPoint.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4StepPoint.icc \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4StepStatus.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4SteppingControl.hh \
   /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4String.hh \
   /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4String.icc \
   /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4SystemOfUnits.hh \
   /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4ThreadLocalSingleton.hh \
   /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4Threading.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4ThreeVector.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4TouchableHandle.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4Track.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4Track.icc \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4TrackStatus.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4TrackVector.hh \
   /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4Types.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4UAtomicDeexcitation.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4VAtomDeexcitation.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4VContinuousDiscreteProcess.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4VEmAngularDistribution.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4VEmFluctuationModel.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4VEmModel.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4VEnergyLossProcess.hh \
   /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4VModularPhysicsList.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4VParticleChange.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4VParticleChange.icc \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4VPhysicalVolume.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4VPhysicalVolume.icc \
   /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4VPhysicsConstructor.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4VProcess.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4VTouchable.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4VTouchable.icc \
   /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4VUPLSplitter.hh \
   /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4VUserPhysicsList.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4VUserTrackInformation.hh \
   /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4ios.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/PTL/Globals.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/PTL/Types.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/PTL/Utility.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/Randomize.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/geomdefs.hh \
   /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/geomwdefs.hh \
   /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/globals.hh \
   /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/pwdefs.hh \
   /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/rundefs.hh \
   /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/templates.hh \
   /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/tls.hh \
-  /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/trkdefs.hh \
   /usr/include/alloca.h \
   /usr/include/asm-generic/errno-base.h \
   /usr/include/asm-generic/errno.h \
-  /usr/include/assert.h \
   /usr/include/c++/13/algorithm \
   /usr/include/c++/13/array \
   /usr/include/c++/13/atomic \
-  /usr/include/c++/13/backward/auto_ptr.h \
   /usr/include/c++/13/backward/binders.h \
   /usr/include/c++/13/bit \
   /usr/include/c++/13/bits/algorithmfwd.h \
-  /usr/include/c++/13/bits/align.h \
   /usr/include/c++/13/bits/alloc_traits.h \
   /usr/include/c++/13/bits/allocated_ptr.h \
   /usr/include/c++/13/bits/allocator.h \
@@ -1740,7 +1560,6 @@ CMakeFiles/simMain.dir/src/PhysicsList.cc.o: /home/kiran/Desktop/try.21_aug_zip/
   /usr/include/c++/13/bits/exception.h \
   /usr/include/c++/13/bits/exception_defines.h \
   /usr/include/c++/13/bits/exception_ptr.h \
-  /usr/include/c++/13/bits/fstream.tcc \
   /usr/include/c++/13/bits/functexcept.h \
   /usr/include/c++/13/bits/functional_hash.h \
   /usr/include/c++/13/bits/hash_bytes.h \
@@ -1787,7 +1606,6 @@ CMakeFiles/simMain.dir/src/PhysicsList.cc.o: /home/kiran/Desktop/try.21_aug_zip/
   /usr/include/c++/13/bits/regex_scanner.tcc \
   /usr/include/c++/13/bits/requires_hosted.h \
   /usr/include/c++/13/bits/shared_ptr.h \
-  /usr/include/c++/13/bits/shared_ptr_atomic.h \
   /usr/include/c++/13/bits/shared_ptr_base.h \
   /usr/include/c++/13/bits/specfun.h \
   /usr/include/c++/13/bits/sstream.tcc \
@@ -1810,8 +1628,6 @@ CMakeFiles/simMain.dir/src/PhysicsList.cc.o: /home/kiran/Desktop/try.21_aug_zip/
   /usr/include/c++/13/bits/stl_multimap.h \
   /usr/include/c++/13/bits/stl_multiset.h \
   /usr/include/c++/13/bits/stl_pair.h \
-  /usr/include/c++/13/bits/stl_raw_storage_iter.h \
-  /usr/include/c++/13/bits/stl_relops.h \
   /usr/include/c++/13/bits/stl_set.h \
   /usr/include/c++/13/bits/stl_stack.h \
   /usr/include/c++/13/bits/stl_tempbuf.h \
@@ -1864,7 +1680,6 @@ CMakeFiles/simMain.dir/src/PhysicsList.cc.o: /home/kiran/Desktop/try.21_aug_zip/
   /usr/include/c++/13/ext/string_conversions.h \
   /usr/include/c++/13/ext/type_traits.h \
   /usr/include/c++/13/fenv.h \
-  /usr/include/c++/13/fstream \
   /usr/include/c++/13/functional \
   /usr/include/c++/13/future \
   /usr/include/c++/13/initializer_list \
@@ -1877,13 +1692,11 @@ CMakeFiles/simMain.dir/src/PhysicsList.cc.o: /home/kiran/Desktop/try.21_aug_zip/
   /usr/include/c++/13/list \
   /usr/include/c++/13/locale \
   /usr/include/c++/13/map \
-  /usr/include/c++/13/memory \
   /usr/include/c++/13/mutex \
   /usr/include/c++/13/new \
   /usr/include/c++/13/ostream \
   /usr/include/c++/13/pstl/execution_defs.h \
   /usr/include/c++/13/pstl/glue_algorithm_defs.h \
-  /usr/include/c++/13/pstl/glue_memory_defs.h \
   /usr/include/c++/13/pstl/pstl_config.h \
   /usr/include/c++/13/ratio \
   /usr/include/c++/13/regex \
@@ -1913,7 +1726,6 @@ CMakeFiles/simMain.dir/src/PhysicsList.cc.o: /home/kiran/Desktop/try.21_aug_zip/
   /usr/include/c++/13/type_traits \
   /usr/include/c++/13/typeinfo \
   /usr/include/c++/13/unordered_map \
-  /usr/include/c++/13/utility \
   /usr/include/c++/13/vector \
   /usr/include/ctype.h \
   /usr/include/endian.h \
@@ -2046,10 +1858,8 @@ CMakeFiles/simMain.dir/src/PhysicsList.cc.o: /home/kiran/Desktop/try.21_aug_zip/
   /usr/include/x86_64-linux-gnu/bits/wordsize.h \
   /usr/include/x86_64-linux-gnu/bits/xopen_lim.h \
   /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h \
-  /usr/include/x86_64-linux-gnu/c++/13/bits/basic_file.h \
   /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h \
   /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
-  /usr/include/x86_64-linux-gnu/c++/13/bits/c++io.h \
   /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h \
   /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h \
   /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_base.h \
@@ -3510,41 +3320,7 @@ CMakeFiles/simMain.dir/src/SteppingAction.cc.o: /home/kiran/Desktop/try.21_aug_z
 
 /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4UnitsTable.icc:
 
-/home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4VEnergyLossProcess.hh:
-
-/home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4VEmFluctuationModel.hh:
-
-/home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4VAtomDeexcitation.hh:
-
-/home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4UAtomicDeexcitation.hh:
-
-/home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4Positron.hh:
-
-/home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4PhysicsLogVector.hh:
-
-/home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4NuclearFormfactorType.hh:
-
-/home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4Gamma.hh:
-
-/home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4EmTableType.hh:
-
-/home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4EmSecondaryParticleType.hh:
-
-/home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4EmSaturation.hh:
-
-/home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4EmProcessSubType.hh:
-
-/home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4EmParameters.hh:
-
-/home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4EmModelManager.hh:
-
 /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4EmLivermorePhysics.hh:
-
-/home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4EmFluoDirectory.hh:
-
-/home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4AtomicShell.hh:
-
-/home/kiran/Desktop/try.21_aug_zip/try/include/PhysicsList.hh:
 
 /home/kiran/Desktop/try.21_aug_zip/try/src/PhysicsList.cc:
 
@@ -3561,8 +3337,6 @@ CMakeFiles/simMain.dir/src/SteppingAction.cc.o: /home/kiran/Desktop/try.21_aug_z
 /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4Exp.hh:
 
 /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4CSGSolid.hh:
-
-/home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4ParticleChangeForLoss.hh:
 
 /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4Box.icc:
 
@@ -3592,8 +3366,6 @@ CMakeFiles/simMain.dir/src/SteppingAction.cc.o: /home/kiran/Desktop/try.21_aug_z
 
 /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h:
 
-/home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4AtomicShellEnumerator.hh:
-
 /usr/include/x86_64-linux-gnu/c++/13/bits/c++io.h:
 
 /usr/include/x86_64-linux-gnu/c++/13/bits/basic_file.h:
@@ -3601,8 +3373,6 @@ CMakeFiles/simMain.dir/src/SteppingAction.cc.o: /home/kiran/Desktop/try.21_aug_z
 /usr/include/x86_64-linux-gnu/bits/xopen_lim.h:
 
 /usr/include/x86_64-linux-gnu/bits/wctype-wchar.h:
-
-/home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4VEmAngularDistribution.hh:
 
 /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h:
 
@@ -3692,8 +3462,6 @@ CMakeFiles/simMain.dir/src/SteppingAction.cc.o: /home/kiran/Desktop/try.21_aug_z
 
 /usr/include/x86_64-linux-gnu/bits/posix2_lim.h:
 
-/home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4LossTableManager.hh:
-
 /usr/include/x86_64-linux-gnu/bits/mathcalls-narrow.h:
 
 /usr/include/x86_64-linux-gnu/bits/math-vector.h:
@@ -3758,8 +3526,6 @@ CMakeFiles/simMain.dir/src/SteppingAction.cc.o: /home/kiran/Desktop/try.21_aug_z
 
 /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4UIcommand.hh:
 
-/home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4EmElementSelector.hh:
-
 /usr/include/c++/13/bit:
 
 /usr/include/c++/13/bits/allocated_ptr.h:
@@ -3767,8 +3533,6 @@ CMakeFiles/simMain.dir/src/SteppingAction.cc.o: /home/kiran/Desktop/try.21_aug_z
 /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4TrajectoryContainer.hh:
 
 /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4TrackVector.hh:
-
-/home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4VPVParameterisation.hh:
 
 /usr/include/x86_64-linux-gnu/bits/sigthread.h:
 
@@ -3825,8 +3589,6 @@ CMakeFiles/simMain.dir/src/SteppingAction.cc.o: /home/kiran/Desktop/try.21_aug_z
 /usr/include/c++/13/bits/alloc_traits.h:
 
 /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4ProcessVector.icc:
-
-/home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4VEmModel.hh:
 
 /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4ProcessVector.hh:
 
@@ -3902,8 +3664,6 @@ CMakeFiles/simMain.dir/src/SteppingAction.cc.o: /home/kiran/Desktop/try.21_aug_z
 
 /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4TouchableHistoryHandle.hh:
 
-/home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4VContinuousDiscreteProcess.hh:
-
 /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4StackedTrack.hh:
 
 /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4ParticleDefinition.icc:
@@ -3952,17 +3712,15 @@ CMakeFiles/simMain.dir/src/SteppingAction.cc.o: /home/kiran/Desktop/try.21_aug_z
 
 /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4GRSSolid.icc:
 
-/home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4PhysicsVectorType.hh:
+/home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4NavigationHistoryPool.hh:
 
-/usr/include/string.h:
+/home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/HepPolyhedron.h:
 
-/home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4ParameterisedNavigation.icc:
+/usr/include/x86_64-linux-gnu/bits/types/__FILE.h:
 
-/home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/RandGauss.icc:
+/home/kiran/products/CLHEP/clhep2462/include/CLHEP/Vector/ThreeVector.h:
 
-/home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/Random.icc:
-
-/home/kiran/products/CLHEP/clhep2462/include/CLHEP/Vector/RotationY.h:
+/usr/include/c++/13/bits/stl_set.h:
 
 /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4MCCIndexConversionTable.hh:
 
@@ -3997,16 +3755,6 @@ CMakeFiles/simMain.dir/src/SteppingAction.cc.o: /home/kiran/Desktop/try.21_aug_z
 /usr/include/x86_64-linux-gnu/bits/floatn.h:
 
 /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Vector/AxisAngle.icc:
-
-/home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4NavigationHistoryPool.hh:
-
-/home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/HepPolyhedron.h:
-
-/usr/include/x86_64-linux-gnu/bits/types/__FILE.h:
-
-/home/kiran/products/CLHEP/clhep2462/include/CLHEP/Vector/ThreeVector.h:
-
-/usr/include/c++/13/bits/stl_set.h:
 
 /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4Exception.hh:
 
@@ -4112,9 +3860,9 @@ CMakeFiles/simMain.dir/src/SteppingAction.cc.o: /home/kiran/Desktop/try.21_aug_z
 
 /usr/include/c++/13/chrono:
 
-/home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/RandFlat.h:
+/usr/include/c++/13/bits/unique_lock.h:
 
-/usr/include/errno.h:
+/home/kiran/products/CLHEP/clhep2462/include/CLHEP/Geometry/Vector3D.h:
 
 /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4NavigationLevelRep.hh:
 
@@ -4155,6 +3903,18 @@ CMakeFiles/simMain.dir/src/SteppingAction.cc.o: /home/kiran/Desktop/try.21_aug_z
 /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/RanluxppEngine.h:
 
 /home/kiran/Desktop/try.21_aug_zip/try/include/RunAction.hh:
+
+/home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/RandFlat.h:
+
+/usr/include/errno.h:
+
+/home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/RandGauss.icc:
+
+/home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4ParameterisedNavigation.icc:
+
+/home/kiran/products/CLHEP/clhep2462/include/CLHEP/Vector/RotationY.h:
+
+/home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/Random.icc:
 
 /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4ParticleDefinition.hh:
 
@@ -4208,6 +3968,12 @@ CMakeFiles/simMain.dir/src/SteppingAction.cc.o: /home/kiran/Desktop/try.21_aug_z
 
 /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4AuxiliaryNavServices.icc:
 
+/home/kiran/Desktop/try.21_aug_zip/try/include/PhysicsList.hh:
+
+/usr/include/c++/13/bits/regex_executor.tcc:
+
+/usr/include/c++/13/bits/stl_tempbuf.h:
+
 /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/MTwistEngine.h:
 
 /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/RandLandau.h:
@@ -4218,13 +3984,13 @@ CMakeFiles/simMain.dir/src/SteppingAction.cc.o: /home/kiran/Desktop/try.21_aug_z
 
 /usr/include/c++/13/bits/move.h:
 
-/home/kiran/products/CLHEP/clhep2462/include/CLHEP/Geometry/Vector3D.h:
-
-/usr/include/c++/13/bits/unique_lock.h:
-
 /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/RandSkewNormal.h:
 
 /usr/include/c++/13/bits/hashtable_policy.h:
+
+/home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4PhysicsVectorType.hh:
+
+/usr/include/string.h:
 
 /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4TrackingManager.hh:
 
@@ -4360,8 +4126,6 @@ CMakeFiles/simMain.dir/src/SteppingAction.cc.o: /home/kiran/Desktop/try.21_aug_z
 
 /usr/include/c++/13/bits/chrono.h:
 
-/home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/QGSP_BERT.hh:
-
 /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Geometry/Transform3D.icc:
 
 /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4Allocator.hh:
@@ -4424,6 +4188,8 @@ CMakeFiles/simMain.dir/src/SteppingAction.cc.o: /home/kiran/Desktop/try.21_aug_z
 
 /usr/include/c++/13/new:
 
+/home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4VPVParameterisation.hh:
+
 /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4ProductionCuts.hh:
 
 /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4VPhysicsConstructor.hh:
@@ -4484,8 +4250,6 @@ CMakeFiles/simMain.dir/src/SteppingAction.cc.o: /home/kiran/Desktop/try.21_aug_z
 
 /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/PTL/Utility.hh:
 
-/home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4DNAModelSubType.hh:
-
 /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/Randomize.hh:
 
 /usr/include/c++/13/bits/codecvt.h:
@@ -4519,8 +4283,6 @@ CMakeFiles/simMain.dir/src/SteppingAction.cc.o: /home/kiran/Desktop/try.21_aug_z
 /usr/include/c++/13/algorithm:
 
 /usr/include/c++/13/atomic:
-
-/home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4MscStepLimitType.hh:
 
 /usr/include/c++/13/backward/binders.h:
 
@@ -4700,10 +4462,6 @@ CMakeFiles/simMain.dir/src/SteppingAction.cc.o: /home/kiran/Desktop/try.21_aug_z
 
 /usr/include/c++/13/stack:
 
-/usr/include/c++/13/bits/regex_executor.tcc:
-
-/usr/include/c++/13/bits/stl_tempbuf.h:
-
 /home/kiran/Desktop/try.21_aug_zip/try/src/DetectorConstruction.cc:
 
 /usr/include/c++/13/bits/streambuf_iterator.h:
@@ -4873,8 +4631,6 @@ CMakeFiles/simMain.dir/src/SteppingAction.cc.o: /home/kiran/Desktop/try.21_aug_z
 /home/kiran/products/CLHEP/clhep2462/include/CLHEP/Random/TripleRand.h:
 
 /usr/include/c++/13/tr1/ell_integral.tcc:
-
-/home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4Electron.hh:
 
 /home/kiran/products/GEANT4/geant4_v11.1.2-install/include/Geant4/G4ReferenceCountedHandle.hh:
 
